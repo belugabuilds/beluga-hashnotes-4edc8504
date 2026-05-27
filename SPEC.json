@@ -1,0 +1,22 @@
+{
+  "title": "HashNotes",
+  "one_liner": "A personal knowledge tracker for documenting and organizing offline password cracking techniques, wordlists, and hashcat command recipes.",
+  "problem_statement": "Security researchers and hobbyists who work extensively with tools like Hashcat accumulate a large amount of trial-and-error knowledge — working command combinations, rule sets, wordlist strategies — that typically gets lost in scattered notes or forgotten entirely. There is no lightweight, offline-friendly tool tailored to organizing this kind of operational cracking knowledge. A dedicated local notebook lets practitioners build a personal reference they can reuse and refine over time.",
+  "target_user": "Security enthusiasts, CTF players, and researchers who regularly use offline password cracking tools like Hashcat and want to track what they have learned without relying on a backend or cloud service.",
+  "features": [
+    "Command Recipe Library: Create, tag, and search saved Hashcat command snippets with fields for hash type, attack mode, wordlist/rule used, and personal notes — all stored in localStorage.",
+    "Session Journal: A chronological log where users can record cracking sessions with date, target hash type, approach used, outcome, and lessons learned — functioning like a structured learning diary.",
+    "Hash Type Quick Reference: A searchable, filterable cheat-sheet of common hash types (MD5, SHA-1, bcrypt, NTLM, etc.) with their Hashcat mode numbers, example hashes, and user-editable notes appended inline."
+  ],
+  "non_goals": [
+    "No actual hash cracking or hashcat execution — this is purely a documentation and reference tool, not a cracking engine.",
+    "No file uploads, wordlist storage, or binary data handling of any kind.",
+    "No sharing, export-to-cloud, or collaborative features — all data stays local to the user's browser."
+  ],
+  "technical_constraints": [
+    "Client-side only — no API calls, no backend, no server-side rendering beyond Next.js static export.",
+    "localStorage persistence — all user-generated content is serialized to and read from localStorage.",
+    "No authentication — the app is fully open with no login, sessions, or user identity.",
+    "Built as a single-page Next.js app using React functional components and Tailwind CSS utility classes."
+  ]
+}
